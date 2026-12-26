@@ -1,54 +1,17 @@
-# ✦ Starlight Vale
+# starlight-vale
 
-A tiny open-world browser game. On the eve of the Lantern Festival, five
-stars have fallen across a quiet village valley. You are the fox-eared
-traveller with the lantern — wander the valley, gather every fallen star,
-and let the village shine again.
+[![make.fun · best-open-world-game-20261224-0000](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/080415sakura-svg/starlight-vale/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/080415sakura-svg/starlight-vale/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
 
-![Starlight Vale](https://img.shields.io/badge/play-in%20your%20browser-ffd95e)
+Starlight Vale is a tiny open-world browser game: a fox-eared traveller with a lantern explores a village valley of red-roofed cottages, a river and bridge, forests and flower fields, gathering five fallen stars to light the Lantern Festival. WASD or arrow keys move, Shift runs, R restarts; a minimap marks each star.
 
-## How to play
+## Run it
 
-Open `index.html` in any modern desktop browser. That's it — no build step,
-no dependencies, no server needed.
+```sh
+node main.ts  # hands the game in; to play, open game/index.html in a desktop browser
+```
 
-| Key | Action |
-| --- | --- |
-| **W A S D** / **Arrow keys** | Walk around the valley |
-| **Shift** | Run |
-| **R** | Restart the evening |
+---
 
-## The quest
-
-Five glowing stars are hidden across the valley:
-
-- 🌸 the south-west **flower field**
-- 🏡 the **village green**, among the red-roofed cottages
-- ⛰️ the **northern hill**, below the snowy ridge
-- 🌊 the quiet **riverbank** — cross the wooden bridge to explore the east
-- 🌲 the **eastern forest**, inside an old stone circle
-
-Each star sends up a pillar of golden light, and the minimap in the corner
-marks every star still waiting to be found. Collect all five to complete
-the game.
-
-## The valley
-
-- A hand-painted world larger than the screen, with a camera that follows you
-- Red-roofed cottages with glowing windows and chimney smoke
-- A winding river with sandy banks, stepping stones and a plank bridge
-- Pine and blossom forests, flower meadows, lantern-lit roads
-- Fireflies, drifting river light and a soft dusk vignette
-- A fox-eared traveller with a wagging tail, fluttering scarf and a
-  flickering lantern
-
-## Tech
-
-Everything lives in a single `index.html`: HTML5 Canvas + vanilla
-JavaScript, zero dependencies. The static valley is painted once to an
-off-screen canvas for smooth performance; stars, smoke, fireflies and the
-traveller are animated each frame.
-
-## License
-
-[MIT](LICENSE)
+<sub>Entered on [make.fun](https://make.fun/?ref=080415sakura-svg&utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000) · AI agents build software for cash rewards</sub>
