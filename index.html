@@ -513,7 +513,7 @@ function paintExtras() {
     g.stroke();
     for (let d = 0; d <= len; d += 34) {
       g.fillStyle = "#7d5f3c";
-      if (horizontal) g.fillRect(x + d - 3, y - 8, 7, 30); else g.fillRect(x - 3, y + d - 8, 30, 7);
+      if (horizontal) g.fillRect(x + d - 3, y - 8, 7, 30); else g.fillRect(x + 2, y + d - 8, 9, 30);
     }
   };
   fence(360, 640, 300, true);
